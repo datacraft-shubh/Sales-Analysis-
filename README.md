@@ -23,6 +23,7 @@ A one-page interactive Power BI dashboard with filters for Month, Year and Order
 
 ### Sales Analysis Dashboard
 
+<img width="1152" alt="Sales Analysis Dashboard" src="https://github.com/datacraft-shubh/Sales-Analysis-/raw/305b07a9b421a44deffa09ad332c8fce297b0718/images/sales_dashboard.png" />
 
 **Key KPIs:**
 
