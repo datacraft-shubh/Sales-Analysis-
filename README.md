@@ -5,7 +5,9 @@
 **Dataset:** Retail transactions 
 **Project Type:** End-to-End Sales Data Analytics
 
+## Dataset
 
+📂 **Download:** [Retail Transactional Dataset (Kaggle)](https://www.kaggle.com/datasets/bhavikjikadara/retail-transactional-dataset)
 
 ## The Business Problem
 A retail business sells many products across several countries and payment channels. Total revenue alone does not show what drives performance.
